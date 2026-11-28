@@ -1,12 +1,36 @@
 (() => {
   const chinese = {
+    "Midnight": "午夜开映",
+    "Turn-based deckbuilder": "回合制卡牌构筑",
+    "Solo project · Combat and deckbuilding systems · Unity / C# · 2026": "个人项目 · 战斗与构筑系统 · Unity / C# · 2026",
+    "Read the enemy’s intent, then decide whether to fire, reload or save the next round for later.": "先看敌人的意图，再决定是开枪、装填，还是把下一发留到后面。",
+    "Midnight combat showing the enemy’s intent, the cylinder and the player’s hand.": "《午夜开映》实机战斗画面，显示敌人意图、弹匣和玩家手牌。",
+    "In-game tutorial comparing the three ammunition types.": "游戏内图解对照三种弹药。",
+    "View Midnight project": "查看《午夜开映》项目",
+    "Download Windows demo": "下载 Windows 试玩版",
+    "Changyu Wen’s portfolio covers combat systems, boss design, rhythm controls, reward loops and player tools.": "文昌钰的游戏设计作品集，包含战斗系统、Boss 战、节奏操作、奖励循环和玩家工具。",
+    "A browser handbook for checking guides, gift preferences and inventory across three Danganronpa games.": "一份涵盖三部《弹丸论破》的浏览器手册，可以查攻略、核对礼物偏好和记录背包。",
+    "A Unity deckbuilder about planning your next shot.": "一款围绕下一发子弹做选择的 Unity 卡牌构筑游戏。",
+    "Midnight | Changyu Wen": "午夜开映｜文昌钰",
+    "When to spend a round": "什么时候该打出下一发",
+    "Rewards that leave room to pivot": "奖励保留转型空间",
+    "Teaching ammo and discard": "在战斗画面里解释弹药和弃牌",
+    "Ammo stays in the cylinder between turns, and newly loaded rounds fire first. Against an enemy with 4 block, a 4-damage standard round deals no health damage. Loading an armor-piercing round first can instead deal 3 damage through the block.": "弹药跨回合保留，新装的先打。敌人有 4 点格挡时，普通弹的 4 点伤害会被挡住。先装穿甲弹再开枪，可以绕过这 4 点格挡，打掉 3 点生命。",
+    "I designed 90 playable character cards and six deckbuilding routes. Standard post-battle rewards reserve a slot for a shot and a slot for a non-shot card. The third slot can favor a theme already taking shape in the deck.": "我设计了 90 张可打出的角色牌和六条构筑路线。普通战后奖励保留一张射击牌和一张非射击牌，第三张可以偏向已经成形的路线。",
+    "The four-page tutorial uses battle screens and arrows. When a card asks you to discard, the selected card stacks on top of it. Confirming sends both to the discard pile.": "四页指引用战斗画面和箭头示范操作。需要弃牌时，选中的手牌叠在打出的牌上，确认后两张牌一起进入弃牌堆。",
+    "I designed the combat rules, card pool and three-act route, used AI to help build the prototype and checked the interactions in the standalone Windows build.": "我负责战斗规则、卡池与三幕路线设计，使用 AI 协助实现原型，并在独立 Windows 试玩版里复查交互。",
+    "Extract the ZIP, then open Midnight.exe.": "完整解压 ZIP 后，双击 Midnight.exe。",
+    "Windows demo, captured in-game.": "Windows 试玩版实机截图。",
+    "Guides, gifts and inventory": "攻略、礼物与背包",
+    "When picking a gift, I wanted to see who would like it and whether I already owned it. The handbook puts those answers next to each other and keeps inventory separate for each game.": "挑礼物时，我想同时知道谁喜欢它、背包里有没有。手册把两项信息放在一起，并为每部作品单独保存背包。",
+    "DanganMate": "弹丸手册",
     'Changyu Wen': '文昌钰',
     'Changyu Wen | Gameplay & Systems Design': '文昌钰｜玩法与系统设计',
     'About | Changyu Wen': '关于我｜文昌钰',
     'Peter Pan | Changyu Wen': 'Peter Pan｜文昌钰',
     'Forgotten Things | Changyu Wen': 'Forgotten Things｜文昌钰',
     'PomoPet | Changyu Wen': 'PomoPet｜文昌钰',
-    'DanganMate | Changyu Wen': 'DanganMate｜文昌钰',
+    'DanganMate | Changyu Wen': '弹丸手册｜文昌钰',
     'Home': '首页', 'Work': '作品', 'About': '关于我', 'Contact': '联系',
     'Skip to content': '跳到正文', 'Main navigation': '主导航',
     'Gameplay & systems design': '玩法与系统设计',
@@ -189,7 +213,7 @@
     });
   }
 
-  const pages = new Set(['index.html', 'about.html', 'peter-pan.html', 'forgotten-things.html', 'pomopet.html', 'danganmate.html']);
+  const pages = new Set(['index.html', 'about.html', 'midnight.html', 'peter-pan.html', 'forgotten-things.html', 'pomopet.html', 'danganmate.html']);
   document.querySelectorAll('a[href]').forEach(link => {
     if (link.hasAttribute('data-language')) {
       const target = new URL(location.href);

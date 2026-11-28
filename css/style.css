@@ -199,3 +199,7 @@ html:lang(zh-CN) h2{font-size:clamp(2rem,4.5vw,3rem)}
 html:lang(zh-CN) .card-copy h3{font-family:var(--font-body);font-size:clamp(1.8rem,3.2vw,2.6rem)}
 html:lang(zh-CN) p,html:lang(zh-CN) dd{line-height:1.85;text-wrap:pretty}
 @media(min-width:640px){.header-tools{inline-size:auto}}
+
+.featured-project .card-still{outline-offset:4px}
+.opening-screen .featured-download{color:var(--accent);text-decoration:underline;text-underline-offset:.2em}
+#midnight .notes-content h3{margin-block-end:-14px}
