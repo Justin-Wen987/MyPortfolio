@@ -9,7 +9,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm a Digital Narrative & Interactive Design student at the University of Pittsburgh (expected Dec 2026, GPA 3.6). I design and develop browser‑based applications, rhythm games, and gamified productivity tools — combining front‑end engineering with user‑centered interaction.
+I hold a BA in Digital Narrative and Interactive Design from the University of Pittsburgh (GPA 3.6), with a focus on game design and a minor in Information Science. I design gameplay systems and build playable prototypes, with experience in browser-based applications, rhythm games, and gamified productivity tools.
 
 ---
 
